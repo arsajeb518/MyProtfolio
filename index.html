@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Welcome To My Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm MD. Ali Akber Sajeb
+                </h1>
+                <p class="hero-subtitle">Educational Technology & Engineering Student</p>
+                <p class="hero-description">
+                    A dedicated undergraduate student in Educational Technology and Engineering, striving for excellence in the field of EdTech specially on web development with a strong academic background.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                        View My Work
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                     Contact Me
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <img src="myimage2.jpg" alt="Profile" class="profile-img">
+                    <div class="profile-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                       I am an EdTech student with a passion for integrating technology into education to make learning more engaging and effective. I have expertices on Mechine Learning,Data Visualization. Currently, I have learned app and web development. I alwayes love to build my skills in creating interactive, user-friendly environment. My goal is to combine my educational background with technical expertise to design digital solutions that enhance learning experiences. </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>8+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Programming Languages</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-interactive">
+                    <div class="interactive-card">
+                        <h3>Personal Information</h3>
+                        <ul>
+                            <li><i class="fas fa-user"></i> Name: MD. Ali Akber Sajeb</li>
+                            <li><i class="fas fa-calendar"></i> DOB: Nov 3, 2004</li>
+                            <li><i class="fas fa-flag"></i> Nationality: Bangladeshi</li>
+                            <li><i class="fas fa-moon"></i> Religion: Islam</li>
+                            <li><i class="fas fa-tint"></i> Blood Group: B+</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Permanent: Shuvopur, Cumilla Sadar, Cumilla</li>
+                            <li><i class="fas fa-home"></i> Present: Kaliakoir, Gazipur</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="C">
+                            <i class="fas fa-code"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item" data-skill="C++">
+                            <i class="fas fa-code"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item" data-skill="Java">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-item" data-skill="Python">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item" data-skill="Unix">
+                            <i class="fab fa-linux"></i>
+                            <span>Unix</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="HTML">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-item" data-skill="CSS">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-item" data-skill="JavaScript">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item" data-skill="MySQL">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item" data-skill="MongoDB">
+                            <i class="fas fa-leaf"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item" data-skill="PHP">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Other Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="Flutter">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="skill-item" data-skill="MS Word">
+                            <i class="fas fa-file-word"></i>
+                            <span>MS Word</span>
+                        </div>
+                        <div class="skill-item" data-skill="MS PowerPoint">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>MS PowerPoint</span>
+                        </div>
+                        <div class="skill-item" data-skill="MS Excel">
+                            <i class="fas fa-file-excel"></i>
+                            <span>MS Excel</span>
+                        </div>
+                        <div class="skill-item" data-skill="Machine Learning">
+                            <i class="fas fa-brain"></i>
+                            <span>Machine Learning</span>
+                        </div>
+                        <div class="skill-item" data-skill="Data Visualization">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Data Visualization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills Section -->
+    <section id="soft-skills" class="soft-skills">
+        <div class="container">
+            <h2 class="section-title">Soft Skills</h2>
+            <div class="soft-skills-grid">
+                <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Problem Solving</h3>
+                    <p>Analytical thinking and creative solutions to complex challenges</p>
+                </div>
+                <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Time Management</h3>
+                    <p>Prioritizing tasks and meeting deadlines efficiently</p>
+                </div>
+                <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Communication</h3>
+                    <p>Clear and effective verbal and written communication</p>
+                </div>
+                <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Leadership</h3>
+                    <p>Guiding teams and taking initiative on projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <a href="https://github.com/arsajeb518" target="_blank" rel="noopener noreferrer" class="project-card-link">
+                    <div class="project-card" data-project="1">
+                        <div class="project-image">
+                            <img src="clock.png" alt="Digital Clock">
+                            <div class="project-overlay">
+                                <button class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Digital Clock</h3>
+                            <p>A digital clock application built with C programming language</p>
+                            <div class="project-tech">
+                                <span>C</span>
+                                <span>Programming</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://github.com/arsajeb518" target="_blank" rel="noopener noreferrer" class="project-card-link">
+                    <div class="project-card" data-project="2">
+                        <div class="project-image">
+                            <img src="fees.jpg" alt="Student Fees System">
+                            <div class="project-overlay">
+                                <button class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Student Fees Management System</h3>
+                            <p>Java-based system for managing student fees and records</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://github.com/arsajeb518" target="_blank" rel="noopener noreferrer" class="project-card-link">
+                    <div class="project-card" data-project="3">
+                        <div class="project-image">
+                            <img src="canteen.webp" alt="BDU Canteen System">
+                            <div class="project-overlay">
+                                <button class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>BDU Canteen Management System</h3>
+                            <p>Comprehensive canteen management system with Java and MySQL</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://github.com/arsajeb518" target="_blank" rel="noopener noreferrer" class="project-card-link">
+                    <div class="project-card" data-project="4">
+                        <div class="project-image">
+                            <img src="fishbasket.jpg" alt="FishBasket">
+                            <div class="project-overlay">
+                                <button class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>FishBasket (Flutter)</h3>
+                            <p>Mobile application developed using Flutter framework</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>FireBase</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <div class="achievements-timeline">
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Academic Excellence Award</h3>
+                        <p class="achievement-date">2024</p>
+                        <p>Achieved Deans Award in Level 2 for demonstrating consistent academic excellence</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Programming Competition Winner</h3>
+                        <p class="achievement-date">2024</p>
+                        <p>Winner in university-level programming competitions and coding challenges</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Successful Project Completion</h3>
+                        <p class="achievement-date">2025</p>
+                        <p>Completed 8+ academic and personal projects including web applications and mobile apps</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Educational Technology Scholar</h3>
+                        <p class="achievement-date">2023 - Present</p>
+                        <p>Pursuing B.Sc. Engineering in Educational Technology, combining education with technical skills</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Technical Certifications</h3>
+                        <p class="achievement-date">2023 - 2025</p>
+                        <p>Completed various online courses and certifications in web development and programming</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>I'm always open to discussing new projects and opportunities.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:aliakber0001@std.bdu.ac.bd" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            aliakber0001@std.uftb.ac.bd
+                        </a>
+                        <a href="tel:+8801927194867" class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            +880 1927 194 867
+                        </a>
+                        <a href="https://github.com/arsajeb518" class="contact-method">
+                            <i class="fab fa-github"></i>
+                            https://github.com/arsajeb518
+                        </a>
+                        <a href="https://linkedin.com/in/arsajeb518" class="contact-method">
+                            <i class="fab fa-linkedin"></i>
+                            https://linkedin.com/in/arsajeb518
+                        </a>
+                        <a href="" class="contact-method">
+                            <i class="fab fa-facebook"></i>
+                            Ali Akber Sajeb
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MD. Ali Akber Sajeb</h3>
+                    <p>Educational Technology & Engineering Student</p>
+                    <p class="footer-description">Passionate about integrating technology into education and creating innovative digital solutions.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect With Me</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/arsajeb518" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/in/arsajeb518" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:aliakber0001@std.bdu.ac.bd" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                        <a href="tel:+8801927194867" class="social-link">
+                            <i class="fas fa-phone"></i>
+                            <span>Phone</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> MD. Ali Akber Sajeb. All rights reserved.</p>
+                
+            </div>
+        </div>
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0 C150,120 350,120 500,60 C650,0 850,0 1000,60 C1150,120 1200,120 1200,120 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.1)"></path>
+            </svg>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
